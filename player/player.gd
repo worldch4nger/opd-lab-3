@@ -1,7 +1,11 @@
 extends CharacterBody2D
 
 const WALK_FORCE = 600
+<<<<<<< HEAD
 const WALK_MAX_SPEED = 420
+=======
+const WALK_MAX_SPEED = 52
+>>>>>>> 4472440 (v0.0.1)
 const STOP_FORCE = 1300
 const JUMP_SPEED = 200
 
